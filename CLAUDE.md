@@ -19,6 +19,7 @@ Contexto para Claude. Leer esto al empezar cualquier tarea en esta carpeta.
 | `Trabajos de Estadistica/` | Ejemplos de los trabajos estadísticos del SAE (informe semanal de 24 págs, placas 911 y numérica, placa de adherentes). Hay que reproducirlos **tal cual**: ver `ESTADISTICA.md`. |
 | `Barrios/` | `Nuevos barrios_ Ojos en alerta.xlsx`: padrón oficial de los 234 barrios con cuadrante, UT, población y **fecha de incorporación**. Se lee con `barrios_programa.py`. |
 | `Logos/` | Logos oficiales. Hoy: `iso_blanco.png` (isotipo del ojo con contorno blanco, para fondos oscuros). Usar siempre estos archivos. |
+| `Notas/` | `NOTA_modelo.docx`: nota recreada con el formato policial. Formalidades en `NOTAS.md`. |
 | `Frecuencia RugGear/` | Imagen con la configuración de frecuencias del equipo RugGear. |
 
 Nuevas tareas: crear una subcarpeta por tema y no mezclar archivos originales con resultados.
@@ -36,6 +37,8 @@ Nuevas tareas: crear una subcarpeta por tema y no mezclar archivos originales co
 Todo trabajo nuevo (informes, mapas, infografías) tiene que respetar el estilo de los ya hechos. **Leer `DISENO.md` en esta carpeta antes de producir cualquier informe o gráfico.** Resumen: logo `Logos/iso_blanco.png` (solo sobre fondo oscuro), Georgia para títulos y Segoe UI para el resto, celeste `#1590cf`/`#22a6e4`, informes A4 en variante clara (con fotos, para imprimir) u oscura (operativos y estadísticas), y mapas oscuros con leyenda de referencias.
 
 Para informes o placas **estadísticas del SAE** leer además `ESTADISTICA.md`: allí está la estructura página por página y el estilo exacto de los tableros oscuros.
+
+Para redactar **notas policiales** leer `NOTAS.md`. Para el **informe de ausentismo** (licencias del personal, datos de salud: uso reservado) leer `AUSENTISMO.md`.
 
 Para entender **cómo funciona la dependencia** (estructura, glosario, recorrido de un hecho, cifras) leer `FUNCIONAMIENTO.md`. Para hacer **presentaciones o exposiciones** con el mismo estilo, leer `EXPOSICION.md` (datos técnicos) y `PRESENTACIONES.md` (cómo se diseñan y se cuentan: grilla, catálogo de láminas, animaciones, voz).
 

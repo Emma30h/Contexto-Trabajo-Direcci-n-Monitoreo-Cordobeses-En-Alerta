@@ -21,6 +21,8 @@ Después, en la aplicación de escritorio de Claude: **+ → Add folder** y eleg
 | `TABLA_SAE.md` | Cómo leer la tabla de hechos del SAE: trampas del archivo, diccionario de columnas, cómo se arman las cifras de las placas, geolocalización |
 | `DISENO.md` | Identidad visual: logo, tipografías, colores, estructura de los informes |
 | `ESTADISTICA.md` | Estructura y estilo de los trabajos estadísticos semanales |
+| `NOTAS.md` | Formato y formalidades de las notas policiales (ELEVO/TRASLADO/REMITO, medidas, sellos y firma) |
+| `AUSENTISMO.md` | Cómo se arma el informe de ausentismo: origen de datos, reglas de conteo y estructura (sin datos de personas) |
 | `PRESENTACIONES.md` | Cómo se diseñan y se cuentan las exposiciones: grilla, catálogo de láminas, animaciones |
 | `EXPOSICION.md` | Datos técnicos de la exposición general y cómo armar una nueva |
 | `leer_tabla_sae.py` | Carga limpia de los CSV del SAE (acentos, fechas mezcladas, duplicados) |
