@@ -54,6 +54,37 @@ SEÑOR DIRECTOR DE FORMACIÓN PROFESIONAL
 2.   A su conocimiento y demás efectos estime corresponder.-
 ```
 
+## Informe de llamado de atención al personal
+
+Distinto de la nota formal: es un informe interno que eleva quien observa la falta. Modelo: `Notas/MODELO_Informe_llamado_de_atencion.docx` en la carpeta local (Drive), con datos reemplazados por marcadores. Contiene un caso real de personal: no se versiona y no se publican nombres, M.I. ni hechos.
+
+Estructura:
+
+```
+CORDOBA, DD de Mes AAAA
+
+OBJETO: INFORMAR
+
+DIRIGIDO A: SUPERIORIDAD
+
+1. ELEVO a Ud. la presente, a los fines de informar que el [Personal Civil / grado]
+   NOMBRE APELLIDO M.I. N° 00000000, quien en el día de la fecha cumple horario
+   comprendido de HH:MM a HH:MM (TURNO X) ha incurrido en [conducta, en términos
+   generales]. [Si hubo directivas previas, mencionarlas.]
+
+2. [Hecho concreto: dónde presta servicio, qué se observó, qué se le dijo al agente,
+   qué respondió y la medida dispuesta, por ejemplo refuerzos de guardia.]
+
+3. A conocimiento y estime corresponder.
+
+                                   JERARQUÍA DE QUIEN INFORMA
+                                   APELLIDO N.
+```
+
+- Sin escudo ni recuadro "SIRVASE CITAR". Letra de 12 puntos. Márgenes del modelo: izquierdo y superior 3,8 cm, derecho 1,25 cm, inferior 1,5 cm.
+- Redactar el hecho en forma directa (quien lo presenció lo afirma), no en potencial ("habría hecho").
+- Es un documento disciplinario: uso reservado.
+
 ## Pendiente de definir
 
 - Cuándo usar Courier New en lugar de Times New Roman (por defecto: Times New Roman).
