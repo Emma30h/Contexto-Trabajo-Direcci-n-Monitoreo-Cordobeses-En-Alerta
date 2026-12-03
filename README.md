@@ -47,16 +47,18 @@ pip install pandas shapely
 
 ## Skills
 
-En `.claude/skills/` hay dos skills de Claude Code:
+En `.claude/skills/` hay tres skills de Claude Code:
 
 | Skill | Para qué |
 |---|---|
 | `cargar-carpeta-medica` | Cargar en Perfiles Garden una carpeta médica avisada por WhatsApp |
 | `informe-licencias-medicas` | Informe de ausentismo con gráficos (claro y oscuro) y el informe solo médico |
+| `placas-zona` | 3 placas para celular de una zona (ingresos, resultados, mapa de calor) y su mensaje de WhatsApp |
 
 Para usarlas desde cualquier carpeta, copiarlas a `~/.claude/skills/` de la máquina nueva. Además:
 
 - **Logos:** las imágenes no se versionan. Poner `logo.png` y `logo_ojo_oscuro.png` en `informe-licencias-medicas/img/` (en la PC de origen están en esa misma carpeta de `~/.claude/skills/`).
 - **Informe:** necesita el proyecto Perfiles con `node_modules` y `.env.local` (no se sube nunca), y Google Chrome.
 - **Carga de carpetas:** necesita Claude in Chrome con las sesiones iniciadas.
+- **Placas de zona:** usa el script `placas_zona.py` del repositorio `estadisticas-ojos-en-alerta` (con `npm install` en `scripts/`), Chrome o Edge e internet para el mapa.
 - Las rutas `C:/Users/...` de las instrucciones y scripts hay que ajustarlas al usuario de la máquina nueva.
